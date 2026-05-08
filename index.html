@@ -1,31 +1,44 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- ================= META ================= -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ================= TAILWIND ================= -->
     <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- ================= GOOGLE FONT ================= -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
       href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
       rel="stylesheet"
     />
+
+    <!-- ================= CSS ================= -->
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/skills.css" />
+
     <title>Fauzan Web</title>
   </head>
 
-  <body class="bg-black text-white">
-    <!-- CONTAINER -->
+  <body class="bg-black text-white font-[Google_Sans]">
+    <!-- ================= MAIN CONTAINER ================= -->
     <div class="max-w-7xl mx-auto px-4 md:px-10">
-      <!-- NAVBAR -->
+      <!-- ================= NAVBAR SECTION ================= -->
       <nav class="py-6">
         <!-- MOBILE NAVBAR -->
         <div class="flex items-center justify-between md:hidden">
-          <!-- HAMBURGER -->
+          <!-- HAMBURGER BUTTON -->
           <button
             id="menu-btn"
-            class="bg-gray-800 border border-gray-700 p-3 rounded-xl"
+            class="bg-gray-800 border border-gray-700 p-3 rounded-xl button-hover"
           >
-            <!-- ICON GARIS 3 -->
             <svg
               xmlns="http://www.w3.org/2000/svg"
               class="w-5 h-5"
@@ -44,14 +57,13 @@
 
           <!-- LOGO -->
           <div class="absolute left-1/2 -translate-x-1/2">
-            <h1 class="text-xl font-bold font-mono">Logo</h1>
+            <h1 class="text-xl font-bold">Logo</h1>
           </div>
 
-          <!-- LET'S TALK ICON -->
+          <!-- CHAT BUTTON -->
           <button
-            class="bg-gray-800 border border-gray-700 p-3 rounded-xl hover:bg-gray-700 transition-all duration-300"
+            class="bg-gray-800 border border-gray-700 p-3 rounded-xl button-hover"
           >
-            <!-- ICON CHAT -->
             <svg
               xmlns="http://www.w3.org/2000/svg"
               class="w-5 h-5"
@@ -76,28 +88,20 @@
         >
           <div class="bg-gray-800 border border-gray-700 rounded-2xl p-4">
             <ul class="flex flex-col gap-4 text-sm font-semibold">
-              <li
-                class="border-b-2 border-transparent hover:border-white transition-all duration-300 pb-2"
-              >
-                <a href="">Home</a>
+              <li class="nav-link pb-2">
+                <a href="/">Home</a>
               </li>
 
-              <li
-                class="border-b-2 border-transparent hover:border-white transition-all duration-300 pb-2"
-              >
-                <a href="">About</a>
+              <li class="nav-link pb-2">
+                <a href="/about">About</a>
               </li>
 
-              <li
-                class="border-b-2 border-transparent hover:border-white transition-all duration-300 pb-2"
-              >
-                <a href="">Skills</a>
+              <li class="nav-link pb-2">
+                <a href="/skills">Skills</a>
               </li>
 
-              <li
-                class="border-b-2 border-transparent hover:border-white transition-all duration-300 pb-2"
-              >
-                <a href="">Project</a>
+              <li class="nav-link pb-2">
+                <a href="/projects">Project</a>
               </li>
             </ul>
           </div>
@@ -106,59 +110,49 @@
         <!-- DESKTOP NAVBAR -->
         <div class="hidden md:flex items-center justify-between">
           <!-- LOGO -->
-          <div>
-            <h1 class="text-2xl font-bold font-mono">Logo</h1>
-          </div>
+          <h1 class="text-2xl font-bold">Logo</h1>
 
           <!-- MENU -->
           <div class="bg-gray-800 border border-gray-700 rounded-xl p-2">
-            <ul class="flex gap-4 font-mono text-sm font-semibold">
-              <li
-                class="p-2 border-b-2 border-transparent hover:border-white transition-all duration-300"
-              >
-                <a href="">Home</a>
+            <ul class="flex gap-4 text-sm font-semibold">
+              <li class="nav-link p-2">
+                <a href="/">Home</a>
               </li>
 
-              <li
-                class="p-2 border-b-2 border-transparent hover:border-white transition-all duration-300"
-              >
-                <a href="">About</a>
+              <li class="nav-link p-2">
+                <a href="/about">About</a>
               </li>
 
-              <li
-                class="p-2 border-b-2 border-transparent hover:border-white transition-all duration-300"
-              >
-                <a href="">Skills</a>
+              <li class="nav-link p-2">
+                <a href="/skills">Skills</a>
               </li>
 
-              <li
-                class="p-2 border-b-2 border-transparent hover:border-white transition-all duration-300"
-              >
-                <a href="">Project</a>
+              <li class="nav-link p-2">
+                <a href="/projects">Project</a>
               </li>
             </ul>
           </div>
 
           <!-- LET'S TALK -->
           <a
-            href=""
-            class="bg-gray-800 border border-gray-700 rounded-xl px-5 py-3 font-mono text-sm font-semibold hover:bg-gray-700 transition-all duration-300"
+            href="/contact"
+            class="bg-gray-800 border border-gray-700 rounded-xl px-5 py-3 text-sm font-semibold button-hover"
           >
             Let's Talk
           </a>
         </div>
       </nav>
-      <!-- HERO SECTION -->
-      <div
-        id="hero-section"
+
+      <!-- ================= HERO SECTION ================= -->
+      <section
+        id="hero"
         class="grid md:grid-cols-2 gap-10 items-center mt-10 md:mt-20"
-        style="font-family: &quot;Google Sans&quot;, sans-serif"
       >
-        <!-- INTRO -->
-        <div id="intro" class="space-y-4 text-center md:text-left">
+        <!-- HERO CONTENT -->
+        <div id="hero-content" class="space-y-4 text-center md:text-left">
           <p class="text-lg font-semibold text-gray-400">I am Fauzan</p>
 
-          <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+          <h1 class="text-4xl md:text-6xl font-bold hero-title">
             A Passionate
             <span class="text-gray-300"> Web Developer </span>
           </h1>
@@ -178,16 +172,16 @@
             <a
               href="files/CV_Fauzan Musyafa Sadad Saputra.pdf"
               download="CV_Fauzan Musyafa Sadad Saputra.pdf"
-              class="inline-block bg-white text-black px-6 py-3 rounded-xl font-semibold hover:scale-105 transition-all duration-300"
+              class="inline-block bg-white text-black px-6 py-3 rounded-xl font-semibold download-btn"
             >
               Download CV
             </a>
 
-            <!-- SVG BUTTON -->
+            <!-- SOCIAL MEDIA -->
             <div class="flex gap-5">
               <!-- LINKEDIN -->
               <div
-                class="group p-3 rounded-full border border-gray-700 backdrop-blur-sm hover:bg-gray-200 hover:scale-110 transition-all duration-300"
+                class="social-icon group p-3 rounded-full border border-gray-700"
               >
                 <a
                   href="https://www.linkedin.com/in/fauzanm27/"
@@ -203,7 +197,7 @@
 
               <!-- GITHUB -->
               <div
-                class="group p-3 rounded-full border border-gray-700 backdrop-blur-sm hover:bg-gray-200 hover:scale-110 transition-all duration-300"
+                class="social-icon group p-3 rounded-full border border-gray-700"
               >
                 <a href="https://github.com/zanozaan" target="_blank">
                   <img
@@ -217,25 +211,145 @@
           </div>
         </div>
 
-        <!-- IMAGE -->
-        <div id="pict" class="flex justify-center md:justify-end items-center">
+        <!-- HERO IMAGE -->
+        <div
+          id="hero-image"
+          class="flex justify-center md:justify-end items-center"
+        >
           <img
             src="images/pic/fauzan-bg-transparent.png"
-            alt="Your Image"
+            alt="Fauzan Image"
             class="w-[260px] md:w-[420px] object-cover"
           />
         </div>
-      </div>
+      </section>
+
+      <!-- SECTION DIVIDER -->
+      <div class="w-full my-12 border-b border-slate-800"></div>
+
+      <!-- ================= ABOUT SECTION ================= -->
+      <section id="about" class="space-y-8">
+        <!-- SECTION TITLE -->
+        <div class="text-center space-y-3">
+          <h1 class="text-3xl font-bold text-gray-400">About Me</h1>
+
+          <p class="max-w-2xl mx-auto text-gray-300">
+            I am a passionate web developer with a keen eye for design and a
+            love for creating seamless user experiences.
+          </p>
+        </div>
+
+        <!-- APPROACH -->
+        <div class="space-y-6">
+          <h2 class="text-center text-xl font-semibold text-gray-400">
+            My Approach
+          </h2>
+
+          <!-- CARD CONTAINER -->
+          <div class="flex flex-col md:flex-row gap-4 justify-between">
+            <!-- CARD -->
+            <div class="approach-card w-full">
+              <p class="approach-number text-bold">01</p>
+              <p>Understand users & goals</p>
+            </div>
+
+            <!-- CARD -->
+            <div class="approach-card w-full">
+              <p class="approach-number text-bold">02</p>
+              <p>Create clean UI layouts</p>
+            </div>
+
+            <!-- CARD -->
+            <div class="approach-card w-full">
+              <p class="approach-number text-bold">03</p>
+              <p>Responsive experiences</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- EXPERIENCE RATE-->
+        <div class="flex justify-center gap-12 text-center">
+          <div>
+            <h3 class="year-experience">02+</h3>
+            <p class="text-gray-400">Years of Experience</p>
+          </div>
+          <div>
+            <h3 class="year-experience">02+</h3>
+            <p class="text-gray-400">Project Completed</p>
+          </div>
+          <div>
+            <h3 class="year-experience">02+</h3>
+            <p class="text-gray-400">Clients Served</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION DIVIDER -->
+      <div class="w-full my-12 border-b border-slate-800"></div>
+
+      <!-- SKILLS -->
+      <section id="skills" class="space-y-8">
+        <!-- SKILLS TITLE -->
+        <div class="text-center space-y-3">
+          <h1 class="text-3xl font-bold text-gray-400">SKILLS</h1>
+          <p class="max-w-2xl mx-auto text-gray-300">
+            Crafting seamless UI/UX and clean code
+          </p>
+
+          <!-- SKILL CARDS -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- ================= CORE SKILLS ================= -->
+            <div class="skill-card">
+              <h2 class="skill-title text-gray-300">Core Skills</h2>
+              <div class="flex flex-wrap gap-2">
+                <p class="skill-badge">Responsive Design</p>
+                <p class="skill-badge">Full Stack Developer</p>
+                <p class="skill-badge">REST API Integration</p>
+                <p class="skill-badge">UI Implementation</p>
+              </div>
+            </div>
+
+            <!-- ================= FRONTEND ================= -->
+            <div class="skill-card">
+              <h2 class="skill-title text-gray-300">Frontend</h2>
+              <div class="flex flex-wrap gap-2">
+                <p class="skill-badge">HTML</p>
+                <p class="skill-badge">CSS</p>
+                <p class="skill-badge">JavaScript</p>
+                <p class="skill-badge">React</p>
+                <p class="skill-badge">TailwindCSS</p>
+              </div>
+            </div>
+
+            <!-- ================= BACKEND ================= -->
+            <div class="skill-card">
+              <h2 class="skill-title text-gray-300">Backend</h2>
+              <div class="flex flex-wrap gap-2">
+                <p class="skill-badge">NodeJS</p>
+                <p class="skill-badge">ExpressJS</p>
+                <p class="skill-badge">MongoDB</p>
+                <p class="skill-badge">MySQL</p>
+              </div>
+            </div>
+
+            <!-- ================= TOOLS ================= -->
+            <div class="skill-card">
+              <h2 class="skill-title text-gray-300">Tools</h2>
+              <div class="flex flex-wrap gap-2">
+                <p class="skill-badge">GitHub</p>
+                <p class="skill-badge">Figma</p>
+                <p class="skill-badge">VS Code</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION DIVIDER -->
+      <div class="w-full my-12 border-b border-slate-800"></div>
     </div>
 
-    <!-- JAVASCRIPT -->
-    <script>
-      const menuBtn = document.getElementById("menu-btn");
-      const mobileMenu = document.getElementById("mobile-menu");
-
-      menuBtn.addEventListener("click", () => {
-        mobileMenu.classList.toggle("hidden");
-      });
-    </script>
+    <!-- ================= JAVASCRIPT ================= -->
+    <script src="js/navbar.js"></script>
   </body>
 </html>
