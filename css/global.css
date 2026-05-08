@@ -1,0 +1,33 @@
+/* ================= GLOBAL STYLE ================= */
+body {
+  scroll-behavior: smooth;
+}
+
+/* ================= BUTTON HOVER ================= */
+.button-hover {
+  transition: all 0.3s ease;
+}
+
+.button-hover:hover {
+  background-color: rgb(55 65 81);
+}
+
+/* ================= NAVIGATION LINK ================= */
+.nav-link {
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  border-color: white;
+}
+
+/* ================= SOCIAL ICON ================= */
+.social-icon {
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: rgb(229 231 235);
+  transform: scale(1.1);
+}

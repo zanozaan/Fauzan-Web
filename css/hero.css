@@ -1,0 +1,13 @@
+/* ================= HERO SECTION ================= */
+.hero-title {
+  line-height: 1.2;
+}
+
+/* ================= DOWNLOAD BUTTON ================= */
+.download-btn {
+  transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+  transform: scale(1.05);
+}
